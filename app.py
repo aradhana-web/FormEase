@@ -1,3 +1,4 @@
+import shutil
 import pytesseract
 from io import BytesIO
 from PIL import Image
@@ -9,8 +10,10 @@ import socket
 import ipaddress
 import pymupdf as fitz
 from werkzeug.utils import secure_filename
-pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
-
+pytesseract.pytesseract.tesseract_cmd = (
+    shutil.which("tesseract")
+    or r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+)
 app = Flask(__name__)
 # Security: Limit total request size to 6 MB
 app.config["MAX_CONTENT_LENGTH"] = 6 * 1024 * 1024
