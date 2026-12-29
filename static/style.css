@@ -1,0 +1,299 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #202b45;
+}
+
+/* Header */
+header {
+    background: #172554;
+    color: white;
+    padding: 22px 8%;
+}
+
+header h2 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #cbd5e1;
+}
+
+/* Hero section */
+.hero {
+    text-align: center;
+    padding: 65px 20px 45px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* Upload section */
+.upload-section {
+    text-align: center;
+    padding: 20px 8% 70px;
+}
+
+.upload-section h2 {
+    font-size: 25px;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card h3 {
+    color: #1e40af;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #64748b;
+    margin-bottom: 22px;
+    min-height: 40px;
+    line-height: 1.5;
+}
+
+.card input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+.card button {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: #1d4ed8;
+}
+
+/* Footer */
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+}
+
+/* Website Processing Result */
+
+#resultSection {
+    background: white;
+    margin: 35px auto;
+    padding: 30px;
+    max-width: 900px;     
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    text-align: left;
+}
+
+#resultTitle {
+    color: #172554;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#resultMessage {
+    color: #15803d;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#resultText {
+    color: #334155;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* FormEase Result Cards */
+
+.result-card {
+    background: #f8fafc;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+.result-card h3 {
+    color: #172554;
+    margin-bottom: 12px;
+}
+
+.result-card li,
+.result-card p {
+    color: #334155;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+#applicationChecklist label {
+    display: inline-block;
+    margin: 8px 0;
+}
+
+/* Improved FormEase Result Formatting */
+
+.result-card {
+    background: #ffffff;
+    padding: 22px;
+    margin: 18px 0;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.result-card h3 {
+    color: #172554;
+    margin-bottom: 15px;
+}
+
+.result-card ul {
+    padding-left: 22px;
+}
+
+.result-card li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+#easyExplanations p {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+#applicationChecklist label {
+    display: block;
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+#applicationChecklist input {
+    margin-right: 8px;
+}
+
+#extractedText {
+    white-space: pre-wrap;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+/* Result Section Styling */
+#resultSection {
+    margin-top: 30px;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.result-card {
+    background: #f5f8fc;
+    padding: 18px;
+    margin-top: 15px;
+    border-radius: 10px;
+    border-left: 4px solid #2563eb;
+}
+
+.result-card h3 {
+    color: #1e3a8a;
+    margin-bottom: 12px;
+}
+
+.result-card li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+#resultMessage {
+    color: #15803d;
+    font-weight: 600;
+}
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .card {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    #resultSection {
+        padding: 15px;
+    }
+
+    .result-card {
+        padding: 12px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    input {
+        max-width: 100%;
+    }
+}
+#resultTitle {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}

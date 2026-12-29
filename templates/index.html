@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FormEase - Smart Form Simplification</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h2>FormEase</h2>
+        <p>Smart Form Simplification System</p>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Understand Forms Easily.</h1>
+
+            <p>
+                Simplify complicated application forms
+                and understand every requirement.
+            </p>
+        </section>
+
+        <section class="upload-section">
+
+            <h2>Choose Your Input Method</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Website Link</h3>
+                    <p>Paste your application webpage URL.</p>
+
+                    <input type="url" id="linkInput"
+                           placeholder="Enter website link">
+
+                    <button id="linkButton">Submit Link</button>
+                </div>
+                <div class="card">
+                    <h3>PDF Upload</h3>
+                    <p>Upload your application PDF.</p>
+
+                    <input type="file" id="pdfInput" accept=".pdf">
+                    <button id="pdfButton">Upload PDF</button>
+                </div>
+
+                
+
+                <div class="card">
+                    <h3>Screenshot Upload</h3>
+                    <p>Upload a screenshot of your form.</p>
+
+                    <input type="file" id="imageInput" accept="image/*">
+
+                    <p id="imageFileName">No file selected</p>
+
+                    <button id="imageButton">Upload Image</button>
+                </div>
+
+            </div>
+
+            <!-- Website Processing Result -->
+            
+<section id="resultSection" hidden>
+
+    <h2 id="resultTitle">Processing Result</h2>
+    <p id="resultMessage"></p>
+
+    <div class="result-card">
+        <h3>Important Information</h3>
+        <ul id="importantInfo"></ul>
+    </div>
+
+    <div class="result-card">
+        <h3>Required Documents</h3>
+        <ul id="requiredDocs"></ul>
+    </div>
+
+    <div class="result-card">
+        <h3>Easy Explanations</h3>
+        <div id="easyExplanations"></div>
+    </div>
+
+    <div class="result-card">
+        <h3>Application Checklist</h3>
+        <div id="applicationChecklist"></div>
+    </div>
+
+    <div class="result-card">
+        <h3>Extracted Text</h3>
+        <div id="extractedText"></div>
+    </div>
+
+</section>
+
+
+        </section>
+    </main>
+
+    <footer>
+        <p>FormEase © 2026 | Smart Form Simplification System</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
