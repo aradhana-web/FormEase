@@ -1,5 +1,5 @@
-import shutil
 import pytesseract
+import shutil
 from io import BytesIO
 from PIL import Image
 from flask import Flask, render_template, request, jsonify
@@ -14,6 +14,7 @@ pytesseract.pytesseract.tesseract_cmd = (
     shutil.which("tesseract")
     or r"C:\Program Files\Tesseract-OCR\tesseract.exe"
 )
+
 app = Flask(__name__)
 # Security: Limit total request size to 6 MB
 app.config["MAX_CONTENT_LENGTH"] = 6 * 1024 * 1024
@@ -346,7 +347,10 @@ def upload_image():
         image = Image.open(BytesIO(image_data))
         image = image.convert("RGB")
 
-        extracted_text = pytesseract.image_to_string(image)
+        extracted_text = pytesseract.image_to_string(
+            image,
+            timeout=20
+        )
         # Fix OCR bullet symbol errors
         extracted_text = extracted_text.replace("¢", "•")
         extracted_text = "\n".join(
